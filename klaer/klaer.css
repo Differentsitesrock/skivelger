@@ -32,3 +32,6 @@ footer{max-width:1120px;margin:0 auto;padding:0 20px 30px;display:flex;justify-c
 .topp nav :focus-visible,.logo:focus-visible{outline:3px solid #dafa5e;outline-offset:-3px}
 @media(max-width:1000px){.topp nav{background:linear-gradient(#203c30,#203c30)}}
 @media(max-width:700px){.topp-inn{padding:8px 18px 0;min-height:0}.topp-bakke{bottom:44px;height:58px;width:424px}.topp nav{margin:8px -18px 0;padding:0 6px;width:auto;max-width:none}.logo{font-size:22px}.logo svg{width:29px;height:29px}}
+
+/* Fast topp (Audun 2026-12-31): følger med når man ruller. scroll-padding gjør at hopp ikke havner under den. */
+.topp{position:sticky;top:0;z-index:50}html{scroll-padding-top:118px}@media(max-width:700px){html{scroll-padding-top:104px}}

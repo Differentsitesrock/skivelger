@@ -200,4 +200,4 @@ function init() {
   Pris.start({ nokkel: 'ski', finn, mine: 1, vindu }); // Bjellen husker valget. Listen «Mine varer» kommer med den felles løsningen for alle sidene.
 }
 globalThis.__GUARD__?.register('ski', { ranked, usikre, kort, HJELP, setD: d => { D = d; }, vindu });
-if (globalThis.SKIDATA) { D = globalThis.SKIDATA; init(); } else fetch('data.json?v=2612301436').then(r => r.json()).then(d => { D = d; init(); }).catch(() => { $('#questionBody').textContent = 'Fikk ikke hentet skiene. Prøv igjen om litt.'; });
+if (globalThis.SKIDATA) { D = globalThis.SKIDATA; init(); } else fetch('data.json?v=2612310011').then(r => r.json()).then(d => { D = d; init(); }).catch(() => { $('#questionBody').textContent = 'Fikk ikke hentet skiene. Prøv igjen om litt.'; });
